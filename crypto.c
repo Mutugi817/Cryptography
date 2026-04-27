@@ -2,7 +2,7 @@
 #include <string.h>
 #include <ctype.h>
 
-#define MAX_TEXT 1024
+#define MAX_TEXT 512
 
 // Function prototypes
 void removeNewline(char* str);
